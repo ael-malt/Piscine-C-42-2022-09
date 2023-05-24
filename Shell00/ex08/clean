@@ -1,0 +1,1 @@
+find -type f -iname "*~" -delete -print -o -iname "#*#" -delete -print
